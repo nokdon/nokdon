@@ -1,6 +1,6 @@
 # Hlieb Dzhuma
 
-Mathematics and data science student @ University of Vienna.
+Mathematics & data science student @ University of Vienna.
 
 Interested in game-solving algorithms, machine learning and computational research.
 
